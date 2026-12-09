@@ -1,7 +1,8 @@
-package org.panx;
+package org.panx.article;
 
 import java.util.*;
 import java.util.regex.Pattern;
+import org.panx.Mime;
 
 public record Article(
     long number,

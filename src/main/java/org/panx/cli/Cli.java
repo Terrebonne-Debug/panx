@@ -1,14 +1,19 @@
-package org.panx;
+package org.panx.cli;
 
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
 import java.util.*;
+import org.panx.*;
+import org.panx.client.DownloadQueue;
+import org.panx.client.NewsService;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 /** Headless commands share the same cache, protocol implementation and download queue as Swing. */
 public final class Cli {
   private Cli() {}
 
-  static boolean dispatch(String[] args) {
+  public static boolean dispatch(String[] args) {
     boolean needed = false;
     for (int i = 0; i < args.length; i++) {
       if (args[i].equals("--data") || !args[i].startsWith("-")) {
@@ -46,7 +51,7 @@ public final class Cli {
     return true;
   }
 
-  static int run(String[] args) throws Exception {
+  public static int run(String[] args) throws Exception {
     Options o = Options.parse(args);
     if (o.has("help") || o.command.equals("help")) {
       help();

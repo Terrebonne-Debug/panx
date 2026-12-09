@@ -6,6 +6,9 @@ import java.nio.file.Path;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.article.Article;
+import org.panx.cli.Cli;
+import org.panx.client.Server;
 
 class StartupProfileTest {
   @TempDir Path data;

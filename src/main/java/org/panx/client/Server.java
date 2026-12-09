@@ -1,4 +1,4 @@
-package org.panx;
+package org.panx.client;
 
 import java.util.Objects;
 

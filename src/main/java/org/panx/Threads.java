@@ -2,6 +2,7 @@ package org.panx;
 
 import java.util.*;
 import java.util.regex.Pattern;
+import org.panx.article.Article;
 
 /** Linear-time Message-ID/References threading with cycle handling and stable sibling order. */
 public final class Threads {

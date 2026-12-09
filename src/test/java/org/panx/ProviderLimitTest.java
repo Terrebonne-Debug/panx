@@ -8,6 +8,9 @@ import java.util.concurrent.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Timeout;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.client.DownloadQueue;
+import org.panx.client.NewsService;
+import org.panx.client.Server;
 
 @Timeout(25)
 class ProviderLimitTest {

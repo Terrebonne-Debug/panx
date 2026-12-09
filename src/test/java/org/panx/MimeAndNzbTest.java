@@ -8,6 +8,9 @@ import java.util.*;
 import java.util.zip.CRC32;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.client.DownloadQueue;
+import org.panx.client.NewsService;
+import org.panx.client.Server;
 
 class MimeAndNzbTest {
   @TempDir Path dir;
@@ -115,8 +118,8 @@ class MimeAndNzbTest {
   @Test
   void downloadQueueAssemblesCachedMultipartAndRefusesIncompleteData() throws Exception {
     try (var store = new Store(dir.resolve("data"));
-        var news = new NewsService(store);
-        var queue = new DownloadQueue(store, news)) {
+         var news = new NewsService(store);
+         var queue = new DownloadQueue(store, news)) {
       Server s =
           store.saveServer(
               new Server(0, "offline fixture", "demo.invalid", 119, false, "", "", 2), false);

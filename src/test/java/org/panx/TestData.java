@@ -1,5 +1,9 @@
 package org.panx;
 
+import org.panx.article.Article;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
+
 import java.util.*;
 
 /** Cached fixture data for tests only; never included in the application. */

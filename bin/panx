@@ -1,0 +1,6 @@
+#!/bin/sh
+# Panx launcher — runs the shaded JAR in the same directory as this script.
+# The build copies this file to target/panx; keep it and panx.jar together
+# when copying the application. JAVA_OPTS passes JVM options through.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec java ${JAVA_OPTS:-} -jar "$DIR/panx.jar" "$@"

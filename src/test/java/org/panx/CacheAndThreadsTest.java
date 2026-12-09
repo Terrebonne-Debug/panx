@@ -6,6 +6,9 @@ import java.nio.file.*;
 import java.util.*;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.article.Article;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 class CacheAndThreadsTest {
   @TempDir Path dir;

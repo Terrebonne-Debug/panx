@@ -8,6 +8,8 @@ import java.nio.charset.StandardCharsets;
 import java.util.concurrent.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Timeout;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 @Timeout(20)
 class NntpWireTest {

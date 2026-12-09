@@ -6,10 +6,10 @@ import jakarta.mail.internet.*;
 import java.io.*;
 import java.nio.charset.*;
 import java.nio.file.*;
-import java.time.*;
 import java.util.*;
 import java.util.regex.*;
 import java.util.zip.CRC32;
+import org.panx.client.NntpClient;
 
 public final class Mime {
   private Mime() {}

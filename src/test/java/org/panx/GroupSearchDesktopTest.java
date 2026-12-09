@@ -12,6 +12,9 @@ import javax.swing.*;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.article.Article;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 @EnabledIfEnvironmentVariable(named = "PANX_UI_TEST", matches = "1")
 @Timeout(40)

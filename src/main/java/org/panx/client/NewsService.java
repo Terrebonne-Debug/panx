@@ -1,8 +1,10 @@
-package org.panx;
+package org.panx.client;
 
 import java.io.*;
 import java.util.*;
 import java.util.concurrent.*;
+import org.panx.Store;
+import org.panx.article.Article;
 
 public final class NewsService implements AutoCloseable {
   public final Store store;
