@@ -1,10 +1,11 @@
-package org.panx;
+package org.panx.client;
 
 import java.io.*;
 import java.net.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 import javax.net.ssl.*;
+import org.panx.article.Article;
 
 /** One sequential NNTP session; bounded workers use separate sessions. */
 public final class NntpClient implements AutoCloseable {

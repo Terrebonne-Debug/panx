@@ -2,7 +2,6 @@ package org.panx;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-import java.io.*;
 import java.net.*;
 import java.nio.file.*;
 import java.security.*;
@@ -10,6 +9,8 @@ import java.util.concurrent.TimeUnit;
 import javax.net.ssl.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 class TlsTest {
   @TempDir Path dir;

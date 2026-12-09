@@ -6,6 +6,8 @@ import java.util.concurrent.Callable;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutionException;
 import javax.swing.*;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 /** Tests a snapshot of unsaved settings without blocking the dialog or writing to the store. */
 final class ConnectionTestPanel extends JPanel {

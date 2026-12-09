@@ -6,13 +6,13 @@ import java.awt.*;
 import java.awt.image.BufferedImage;
 import java.lang.reflect.*;
 import java.nio.file.*;
-import java.util.concurrent.*;
 import java.util.function.BooleanSupplier;
 import javax.imageio.ImageIO;
 import javax.swing.*;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.article.Article;
 
 @EnabledIfEnvironmentVariable(named = "PANX_UI_TEST", matches = "1")
 class DesktopTest {

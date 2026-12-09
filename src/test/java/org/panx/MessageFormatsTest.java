@@ -6,6 +6,7 @@ import java.nio.file.*;
 import java.util.*;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.article.Article;
 
 class MessageFormatsTest {
   @TempDir Path temp;

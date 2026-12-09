@@ -5,6 +5,8 @@ import java.nio.file.*;
 import java.util.*;
 import javax.xml.XMLConstants;
 import javax.xml.parsers.*;
+import org.panx.article.Article;
+import org.panx.client.NntpClient;
 import org.w3c.dom.*;
 
 public final class Nzb {

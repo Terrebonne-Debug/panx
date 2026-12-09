@@ -8,6 +8,10 @@ import java.util.zip.CRC32;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.Timeout;
 import org.junit.jupiter.api.io.TempDir;
+import org.panx.client.DownloadQueue;
+import org.panx.client.NewsService;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 @Timeout(20)
 class CacheAndDownloadTest {
@@ -92,8 +96,8 @@ class CacheAndDownloadTest {
   @Test
   void assemblesCachedMultipartYencWithoutOverwritingExistingFile() throws Exception {
     try (var store = new Store(temp.resolve("cache"));
-        var news = new NewsService(store);
-        var queue = new DownloadQueue(store, news)) {
+         var news = new NewsService(store);
+         var queue = new DownloadQueue(store, news)) {
       var s = TestData.seed(store);
       Path output = temp.resolve("out");
       Files.createDirectories(output);

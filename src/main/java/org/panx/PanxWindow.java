@@ -11,6 +11,11 @@ import java.util.function.Consumer;
 import javax.swing.*;
 import javax.swing.event.*;
 import javax.swing.table.*;
+import org.panx.article.Article;
+import org.panx.client.DownloadQueue;
+import org.panx.client.NewsService;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 /** Swing owns view state; network, MIME and large cache queries run on workers. */
 public final class PanxWindow extends JFrame {
@@ -674,8 +679,8 @@ public final class PanxWindow extends JFrame {
                 s.id(),
                 g,
                 a.messageId(),
-                flag ? a.read() : !a.read(),
-                flag ? !a.flagged() : a.flagged());
+                    flag == a.read(),
+                    flag != a.flagged());
           return true;
         },
         v -> loadArticles(null));

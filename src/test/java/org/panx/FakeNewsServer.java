@@ -1,5 +1,7 @@
 package org.panx;
 
+import org.panx.client.Server;
+
 import java.io.*;
 import java.net.*;
 import java.nio.charset.StandardCharsets;

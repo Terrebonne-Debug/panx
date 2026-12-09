@@ -3,6 +3,7 @@ package org.panx;
 import java.awt.GraphicsEnvironment;
 import java.nio.file.*;
 import javax.swing.*;
+import org.panx.cli.Cli;
 
 public final class Main {
   private Main() {}

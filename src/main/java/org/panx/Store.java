@@ -8,6 +8,9 @@ import java.nio.file.attribute.PosixFilePermissions;
 import java.sql.*;
 import java.util.*;
 import java.util.zip.*;
+import org.panx.article.Article;
+import org.panx.client.NntpClient;
+import org.panx.client.Server;
 
 /** Indexed, transactional local cache. All methods serialize access to the SQLite connection. */
 public final class Store implements AutoCloseable {

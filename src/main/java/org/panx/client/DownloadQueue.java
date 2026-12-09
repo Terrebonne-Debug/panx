@@ -1,10 +1,12 @@
-package org.panx;
+package org.panx.client;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.*;
 import java.util.*;
 import java.util.concurrent.*;
+import org.panx.Mime;
+import org.panx.Store;
 
 /**
  * Persistent file jobs. A resumed job reuses already cached articles and verifies every yEnc part.
